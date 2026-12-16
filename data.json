@@ -4,7 +4,7 @@
   "html_head": "<meta name=\"google-site-verification\" content=\"AVcVSwEO928iH6ALeqL1kL55s7iFadrJhziVGu8dZPc\" />\n<link rel=\"canonical\" href=\"https://caferoyaledinburgh.co.uk/privacy-policy/\">\n<link rel=\"alternate\" href=\"https://caferoyaledinburgh.co.uk/privacy-policy/\" hreflang=\"en-GB\" />\n<link rel=\"alternate\" href=\"https://caferoyaledinburgh.co.uk/privacy-policy/\" hreflang=\"en\" />\n<link rel=\"alternate\" href=\"https://caferoyaledinburgh.co.uk/privacy-policy/\" hreflang=\"x-default\" />",
   "template": "review",
   "language_code": "en",
-  "allow_indexing": true,
+  "allow_indexing": false,
   "redirect_404s_to_homepage": true,
   "use_www_version": true,
   "breadcrumbs": false,
@@ -121,6 +121,7 @@
   },
   "seo_description": "Discover the best casinos not on the GamStop scheme. Compare bonuses, withdrawal speed, and legality. Reviewed & ranked for UK players in 2026.",
   "redirect_site": null,
+  "class_salt": null,
   "hero_title": "Best Non GamStop Casinos UK 2026",
   "hero_subtitle": null,
   "hero_badge": null,
@@ -272,8 +273,8 @@
     }
   ],
   "url": "www.caferoyaledinburgh.co.uk",
-  "_generated_at": "2026-12-14T14:09:34.496Z",
+  "_generated_at": "2026-12-16T11:10:19.183Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-14T14:09:35.369Z",
-  "_deploy_trigger": "cnrk8"
+  "_last_deploy": "2026-12-16T11:10:20.126Z",
+  "_deploy_trigger": "ki6cej"
 }
